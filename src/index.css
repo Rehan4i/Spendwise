@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+:root{--bg:#F8FAFC;--card:#fff;--tx:#0F172A;--mu:#64748B;--bd:#E2E8F0;--pr:#16A36A}
+.dark{--bg:#0B1220;--card:#111A2C;--tx:#E5E7EB;--mu:#94A3B8;--bd:#1F2A3D;--pr:#22C384;color-scheme:dark}
+body{background:var(--bg);color:var(--tx);font-family:Inter,"Plus Jakarta Sans",system-ui,sans-serif;margin:0}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:18px}
+.side{background:var(--card);border-color:var(--bd)}
+.btn{background:var(--pr);color:#fff;border-radius:12px;padding:9px 16px;font-weight:600;display:inline-flex;gap:6px;align-items:center;cursor:pointer;transition:.15s}
+.btn:hover{filter:brightness(.93)}.btn.g{background:transparent;color:var(--tx);border:1px solid var(--bd)}.btn.r{background:#DC2626}
+.inp{width:100%;background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:9px 12px;color:var(--tx)}
+.inp:focus{outline:2px solid var(--pr);outline-offset:1px}
+.mu{color:var(--mu)}.navon{background:rgba(22,163,106,.12);color:var(--pr)}
+label{display:block;font-size:12px;font-weight:600;color:var(--mu);margin-bottom:4px}
+.pill{background:var(--card);border:1px solid var(--bd);border-radius:999px;padding:4px}
+.bdg{display:inline-block;font-size:11px;font-weight:600;padding:1px 8px;border-radius:99px;background:rgba(217,119,6,.15);color:#D97706}
